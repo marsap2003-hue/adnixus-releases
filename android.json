@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "android": {
-    "releaseId": "android-9",
+    "releaseId": "android-10",
     "version": "1.0.0",
-    "nativeVersionCode": 9,
-    "runtimeVersion": "63bdc75fc3d7c6efada56a3c0b1c0c6e0d5eead6",
+    "nativeVersionCode": 10,
+    "runtimeVersion": "b31ad6c19f89805b20afb2c229362a6e379f7958",
     "replacesRuntimeVersions": [
       "f0593c527365f01b65ca4686193e27d6b52a4338",
       "0215a1e4274828b2c2b7d573078337f8a8cd522a",
@@ -13,10 +13,11 @@
       "57ef02337afdd4fb563ad266d93ed67ba8644289",
       "dc43f2a43a66a96ad02d0778fb2281c7ccf73ae8",
       "2f10897e110526cf481c1220838cabace105d403",
-      "34bc7a8e510d3007c47b13259ace6b89b5623fcb"
+      "34bc7a8e510d3007c47b13259ace6b89b5623fcb",
+      "63bdc75fc3d7c6efada56a3c0b1c0c6e0d5eead6"
     ],
-    "apkUrl": "https://expo.dev/artifacts/eas/8x6vZRBF7j7lC2K1a6g64gAUzeZO9niloTKCX3J5lXM.apk",
-    "notes": "Max duration stopwatch with preparation and editable results; notes after completed sets; synchronized timer sound and vibration. Install over your existing ADNIXUS app to keep your data. Do not uninstall first.",
-    "namedApkUrl": "https://github.com/marsap2003-hue/adnixus-releases/releases/download/android-9/ADNIXUS-1.0.0-build9.apk"
+    "apkUrl": "https://expo.dev/artifacts/eas/4rRislvRVnO--BUeW3-KDzqoo80hxJWjBPKVsk6ebI0.apk",
+    "notes": "AdMob test banner below Workout Summary with consent and privacy controls; includes all recent workout, timer, History and startup fixes. Install over your existing ADNIXUS app to keep your data. Do not uninstall first.",
+    "namedApkUrl": "https://github.com/marsap2003-hue/adnixus-releases/releases/download/android-10/ADNIXUS-1.0.0-build10.apk"
   }
 }
