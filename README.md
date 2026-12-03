@@ -2,7 +2,7 @@
 
 The official Android installation and update information for ADNIXUS.
 
-[Download the official APK](https://github.com/marsap2003-hue/adnixus-releases/releases/download/android-10/ADNIXUS-1.0.0-build10.apk)
+[Download the official APK](https://github.com/marsap2003-hue/adnixus-releases/releases/latest/download/ADNIXUS.apk)
 
 Open the downloaded file with Android's Package installer. Install over the existing ADNIXUS app; do not uninstall it first, so your local workouts stay on your phone.
 
