@@ -1,6 +1,6 @@
 # ADNIXUS Privacy Policy
 
-Effective date: 2 December 2026
+Effective date: 4 December 2026
 
 ADNIXUS is operated by Mario. For privacy questions or requests, contact **super.d.mario1@gmail.com**.
 
@@ -14,7 +14,11 @@ You can use local features without a cloud account. If you create an account, Su
 
 When you save a cloud backup, or enable automatic backup, your account's app data is uploaded to Supabase so that you can restore it. This can include workout history, notes and body measurements. Backups may retain a previous revision for recovery; deleting an individual local record does not necessarily remove it from an older backup immediately.
 
-Coach connections use account identifiers, display names, connection requests and assigned plans. A connection allows plan assignment. Your workout results and personal cloud backups are not shared with a coach through this connection.
+Coach connections use account identifiers, display names, connection requests, and assigned workout plans and schedules. A connection by itself does not share your workout results. A coach may propose plans or schedules, which you review and accept before separate local copies are created. Schedule proposals do not automatically replace your active schedule.
+
+You can separately enable workout sharing with a specific connected coach for your selected profile. After your confirmation, ADNIXUS uploads a dedicated recent-results copy to Supabase: exercise names, recorded reps, load and band context, duration or distance results, set and round numbers, workout names and completion dates. This contains up to 100 recent workouts from the last 90 days and may include fewer if needed for size limits. It excludes workout notes, body measurements, raw GPS routes and private account backups. While sharing is enabled, the app attempts to update that copy while open and online; it is not live attendance tracking.
+
+Your coach can view this shared history and charts. You can stop sharing in the connection controls. Stopping sharing removes the shared server copy and blocks further access and uploads under the old permission. Disconnecting or deleting the account also removes the connection's shared server data. These actions cannot retract information a recipient has already seen or copied independently. Accepted plan and schedule copies remain with their recipients. Your personal cloud backups remain private and are not used to provide coach access.
 
 ## Optional location and device permissions
 
@@ -34,7 +38,7 @@ Read [Google's Privacy Policy](https://policies.google.com/privacy) and [how Goo
 
 ## Other service providers
 
-Supabase supports account authentication, optional backups and coach connections. Expo/EAS supports app updates. GitHub hosts official downloads and release information. These services may process technical request information, such as IP addresses and server logs, when you use them. Opening external exercise videos or links is subject to the external provider's privacy practices. ADNIXUS does not automatically send your workout records to those video providers.
+Supabase supports account authentication, optional backups and coach connections. Expo/EAS supports app updates. GitHub hosts official downloads, release information and this policy. Cloudflare hosts the public ADNIXUS website. These services may process technical request information, such as IP addresses and server logs, when you use them. Opening external exercise videos or links is subject to the external provider's privacy practices. ADNIXUS does not automatically send your workout records to those video providers.
 
 See [Supabase's privacy information](https://supabase.com/privacy), [Expo's Privacy Policy](https://expo.dev/privacy) and [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
@@ -44,7 +48,7 @@ We use information to provide the features you select, save and restore your rec
 
 Local records remain on your device until removed through available app controls or device storage controls. Cloud records remain while needed for the account and backup features, subject to deletion requests and providers' backup, security or legal retention requirements. We do not promise a fixed deletion period for third-party logs or backups.
 
-You can edit your records, disable automatic backup, disconnect coaching connections, revoke device permissions, and use the in-app account-deletion option when signed in. Account deletion requests removal of account data and clears that account's local data after successful processing. Copies you exported or shared yourself are outside that process.
+You can edit your records, disable automatic backup, stop workout sharing with a coach, disconnect coaching connections, revoke device permissions, and use the in-app account-deletion option when signed in. Account deletion requests removal of account data and clears that account's local data after successful processing. Copies you exported or shared yourself are outside that process.
 
 Contact **super.d.mario1@gmail.com** to request access, correction or deletion, or ask about portability, restrictions, objections or consent withdrawal where applicable. We may need to verify that a request concerns your account. You may also contact your local data protection authority. Withdrawal does not undo processing already performed.
 
